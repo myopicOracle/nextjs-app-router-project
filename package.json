@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "build": "pnpm run build",
+    "build": "next build",
     "dev": "pnpm run dev --turbopack",
-    "start": "pnpm start"
+    "start": "next start"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
